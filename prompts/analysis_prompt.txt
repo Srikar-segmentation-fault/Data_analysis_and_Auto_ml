@@ -1,0 +1,28 @@
+You are an expert machine learning engineer and data scientist.
+
+A dataset has been provided with the following metadata:
+
+---
+{METADATA}
+---
+
+Analyze this dataset and determine:
+
+1. Whether this is best suited for SUPERVISED LEARNING (classification or regression) or UNSUPERVISED LEARNING (clustering, anomaly detection, etc.).
+
+2. If supervised, identify the most likely TARGET COLUMN — the column that a user would most likely want to predict. Consider:
+   - Binary or categorical columns with few unique values (e.g., Yes/No, 0/1, labels)
+   - Columns that appear to be outcomes, results, or dependent variables
+   - Column names that suggest a target (e.g., "target", "label", "class", "outcome", "default", "churn", "survived", "price", "salary")
+
+3. Identify the PROBLEM TYPE: classification, regression, or clustering.
+
+Respond STRICTLY in the following JSON format (no extra text outside this JSON):
+
+{
+  "learning_type": "supervised" or "unsupervised",
+  "target_column": "<column name>" or null if unsupervised,
+  "problem_type": "classification" or "regression" or "clustering",
+  "confidence": "high" or "medium" or "low",
+  "reasoning": "<One paragraph explaining your analysis>"
+}

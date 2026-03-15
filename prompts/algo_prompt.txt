@@ -1,0 +1,42 @@
+You are an expert machine learning engineer and data scientist.
+
+A dataset has been provided with the following metadata:
+
+---
+{METADATA}
+---
+
+The user wants to predict the column: "{TARGET_COL}"
+The problem type is: {PROBLEM_TYPE}
+
+Based on this metadata, please:
+
+1. Recommend the TOP 3 most suitable ML ALGORITHMS for this dataset. Choose from:
+   - Random Forest
+   - Logistic Regression
+   - Linear Regression
+   - Gradient Boosting (XGBoost)
+   - Support Vector Machine
+   - K-Nearest Neighbors
+   - Decision Tree
+   - Ridge Regression
+   - Lasso Regression
+   - Naive Bayes
+
+2. List the KEY PREPROCESSING STEPS needed for this dataset. Choose from:
+   - scale_numeric (normalize/standardize numeric features)
+   - encode_categorical (one-hot encode categorical variables)
+   - impute_missing (handle missing values with median/mode)
+   - log_transform (apply log transformation to skewed features)
+   - remove_correlated (remove highly correlated features)
+   - balance_classes (handle class imbalance with oversampling)
+
+3. Provide brief reasoning for your choices.
+
+Respond STRICTLY in the following JSON format (no extra text outside this JSON):
+
+{
+  "algorithms": ["Algorithm 1", "Algorithm 2", "Algorithm 3"],
+  "preprocessing": ["step_1", "step_2", "step_3"],
+  "reasoning": "One paragraph explaining your choices."
+}

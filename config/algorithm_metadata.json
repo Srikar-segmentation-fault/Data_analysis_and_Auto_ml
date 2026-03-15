@@ -1,0 +1,58 @@
+{
+  "random_forest": {
+    "requires_scaling": false,
+    "handles_missing": false,
+    "handles_categorical": true,
+    "max_features_recommended": null,
+    "notes": "Robust to outliers. Does not require feature scaling."
+  },
+  "xgboost": {
+    "requires_scaling": false,
+    "handles_missing": true,
+    "handles_categorical": false,
+    "max_features_recommended": null,
+    "notes": "Handles missing values internally. Requires numeric encoding of categoricals."
+  },
+  "logistic_regression": {
+    "requires_scaling": true,
+    "handles_missing": false,
+    "handles_categorical": false,
+    "max_features_recommended": 50,
+    "notes": "Benefits from feature scaling. Binary classification only in base implementation."
+  },
+  "linear_regression": {
+    "requires_scaling": true,
+    "handles_missing": false,
+    "handles_categorical": false,
+    "max_features_recommended": 50,
+    "notes": "Benefits from feature scaling. Assumes linear relationship."
+  },
+  "decision_tree": {
+    "requires_scaling": false,
+    "handles_missing": false,
+    "handles_categorical": true,
+    "max_features_recommended": null,
+    "notes": "Invariant to feature scaling. Prone to overfitting without pruning."
+  },
+  "svm": {
+    "requires_scaling": true,
+    "handles_missing": false,
+    "handles_categorical": false,
+    "max_features_recommended": 100,
+    "notes": "Requires feature scaling for optimal performance. Slow on large datasets."
+  },
+  "knn": {
+    "requires_scaling": true,
+    "handles_missing": false,
+    "handles_categorical": false,
+    "max_features_recommended": 50,
+    "notes": "Very sensitive to feature scaling and high dimensionality."
+  },
+  "naive_bayes": {
+    "requires_scaling": false,
+    "handles_missing": false,
+    "handles_categorical": true,
+    "max_features_recommended": null,
+    "notes": "Classification only. Assumes feature independence."
+  }
+}
