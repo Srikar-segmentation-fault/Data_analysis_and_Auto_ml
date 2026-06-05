@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  automl-builder:
+    build: .
+    ports:
+      - "3838:3838"
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    volumes:
+      - ./logs:/var/log/shiny-server
+    restart: unless-stopped
